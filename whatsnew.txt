@@ -1,0 +1,7 @@
+v1.02
++ smaller footprint
+
+v1.01
++ added win9x support
+
+v1.00 (initial release)
