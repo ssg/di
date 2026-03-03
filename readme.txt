@@ -54,11 +54,6 @@ long as you keep the copyright and the distribute the package intact. Sending me
 thankful letters is allowed.
 
 
-CONTACT
+LICENSE
 =======
-E-mail:
-  ssg@null.net
-  ssg@sourtimes.org
-
-Web:
-  http://ssg.sourtimes.org
+GPLv3
